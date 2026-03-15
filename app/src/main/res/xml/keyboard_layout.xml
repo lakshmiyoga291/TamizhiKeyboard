@@ -1,0 +1,12 @@
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
+    android:keyWidth="20%p"
+    android:keyHeight="60dp">
+
+    <Row>
+        <Key android:keyLabel="𑀓" android:codes="10753"/>
+        <Key android:keyLabel="𑀕" android:codes="10755"/>
+        <Key android:keyLabel="𑀘" android:codes="10760"/>
+        <Key android:keyLabel="𑀚" android:codes="10762"/>
+    </Row>
+
+</Keyboard>
